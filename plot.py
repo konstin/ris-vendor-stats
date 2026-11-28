@@ -7,7 +7,7 @@
 # ]
 #
 # [tool.uv]
-# exclude-newer = "7 days"
+# exclude-newer = "3 days"
 # ///
 
 from __future__ import annotations
