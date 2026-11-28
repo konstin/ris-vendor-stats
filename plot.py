@@ -1,6 +1,6 @@
 #!/usr/bin/env -S uv run --script
 # /// script
-# requires-python = ">=3.8"
+# requires-python = ">=3.15"
 # dependencies = [
 #   "matplotlib>=3.5.1",
 #   "pandas>=1.4.0",
