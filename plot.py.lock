@@ -14,7 +14,7 @@ exclude-newer-span = "P3D"
 [manifest]
 requirements = [
     { name = "matplotlib", specifier = ">=3.5.1" },
-    { name = "pandas", specifier = ">=1.4.0" },
+    { name = "pandas", specifier = ">=1.4" },
 ]
 
 [[package]]
