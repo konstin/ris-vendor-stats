@@ -11,7 +11,7 @@ Number of websites per vendor over time:
 Regenerate the plot:
 
 ```console
-uv run --script plot.py
+uv run --preview --script plot.py
 ```
 
 CC-BY konstin

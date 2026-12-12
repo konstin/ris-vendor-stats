@@ -1,4 +1,4 @@
-#!/usr/bin/env -S uv run --script
+#!/usr/bin/env -S uv run --preview --script
 # /// script
 # requires-python = ">=3.15"
 # dependencies = [
